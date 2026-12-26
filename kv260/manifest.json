@@ -1,0 +1,10 @@
+{
+  "core_id": "pokemonmini",
+  "name": "Pokemon Mini",
+  "category": "Console",
+  "repo": "KriSTer-devel/PokemonMini_KriSTer",
+  "upstream_repo": "https://github.com/MiSTer-devel/PokemonMini_MiSTer",
+  "upstream_commit": "4c0baf3008f3",
+  "status": "PORTED + VERILATOR SV-LINT PASS (pending morning Vivado .bit.bin & KV260 HDMI test)",
+  "notes": "Fixed 40MHz/32MHz/4.21MHz MMCM+div4 PLL, fixed p0_s1c88.sv SC/ALUOP declarations & ADC_BUS inout."
+}

@@ -1,0 +1,44 @@
+# Bitstreams, firmware, and compiled outputs
+*.bit
+*.bin
+*.bit.bin
+*.rbf
+*.dtbo
+*.xsa
+*.dcp
+*.elf
+*.o
+*.a
+*.so
+
+# ROMs, BIOSes, and cartridge images (NEVER commit copyrighted media)
+*.rom
+*.a26
+*.col
+*.ws
+*.wsc
+*.lnx
+*.int
+*.vec
+*.chf
+*.min
+*.zip
+*.7z
+*.img
+*.iso
+
+# Screenshots and captures
+*.png
+*.jpg
+*.jpeg
+*.bmp
+
+# Vivado & simulation build outputs
+vivado/
+*.log
+*.jou
+*.vcd
+*.fst
+.Xil/
+obj_dir/
+__pycache__/

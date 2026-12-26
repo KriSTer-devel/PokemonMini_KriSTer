@@ -1,0 +1,15 @@
+# KV260 Drop-In MiSTer Core Manifest: Pokemonmini
+id=pokemonmini
+name=Pokemonmini (MiSTer KV260)
+category=Console
+description=Upstream MiSTer-devel Pokemonmini core ported to AMD Kria KV260 (URAM288 0-BRAM kit)
+bitstream=/lib/firmware/mister-pokemonmini/mister_pokemonmini_kv260.bit.bin
+dtbo=/lib/firmware/mister-pokemonmini/mister_pokemonmini_kv260.dtbo
+overlay=mister-pokemonmini
+launcher=/usr/local/bin/kv260-hps-daemon
+args=--base 0x80000000 --core pokemonmini
+hps_daemon=1
+hps_base=0x80000000
+config_section=pokemonmini
+nvram_dir=/media/fat/config/nvram/pokemonmini
+enabled=1
